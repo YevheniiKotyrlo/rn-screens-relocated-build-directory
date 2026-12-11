@@ -11,10 +11,11 @@
     "test": "jest"
   },
   "dependencies": {
+    "@react-native/new-app-screen": "0.89.0",
     "react": "19.3.0",
     "react-native": "0.89.0",
-    "@react-native/new-app-screen": "0.89.0",
-    "react-native-safe-area-context": "^5.5.2"
+    "react-native-safe-area-context": "^5.5.2",
+    "react-native-screens": "4.32.0-nightly-20261210-56c383218"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
